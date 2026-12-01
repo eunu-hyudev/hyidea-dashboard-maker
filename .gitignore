@@ -1,0 +1,6 @@
+# 백업·임시
+*.bak_*
+*:Zone.Identifier
+node_modules/
+# 테스트 산출물 (README용 스크린샷은 docs/screenshots 로 복사)
+tests/out/
